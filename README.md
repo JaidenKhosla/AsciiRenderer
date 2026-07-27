@@ -45,6 +45,11 @@ cv2.destroyAllWindows()
     - cv2.FONT_HERSHEY_SCRIPT_SIMPLEX,
     - cv2.FONT_HERSHEY_SCRIPT_COMPLEX
 
+## Installation
+```
+pip install AsciiRenderer
+```
+
 ## Roadmap:
 
 - __Add support for Ascii Rendering into a string.__

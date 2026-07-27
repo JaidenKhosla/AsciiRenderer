@@ -1,0 +1,19 @@
+[project]
+name = "AsciiRenderer"
+version = "0.0.1"
+authors = [
+  { name="Jaiden Khosla" },
+]
+description = "A package for all things ASCII rendering."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/JaidenKhosla/AsciiRenderer"
+Issues = "https://github.com/JaidenKhosla/AsciiRenderer/issues"
